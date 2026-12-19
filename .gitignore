@@ -1,0 +1,44 @@
+# Environment
+.env
+.env.local
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/*.tsbuildinfo
+coverage/
+
+# Database & Uploads
+*.db
+*.sqlite
+*.sqlite3
+backend/storage/
+backend/uploads/
+backend/reports_output/
+postgres_data/
+
+# ML Weights (do not commit large checkpoints)
+ml/models/*.pt
+ml/models/*.onnx
+ml/models/*.pth
+!ml/models/README.md
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

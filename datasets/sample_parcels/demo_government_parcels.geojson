@@ -1,0 +1,239 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.584,
+              12.972
+            ],
+            [
+              77.5862,
+              12.972
+            ],
+            [
+              77.5862,
+              12.973799999999999
+            ],
+            [
+              77.584,
+              12.973799999999999
+            ],
+            [
+              77.584,
+              12.972
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_code": "DEMO-GOV-001",
+        "name": "North Revenue Plot A (Fictional)",
+        "ownership_category": "GOVERNMENT_LAND",
+        "state": "Karnataka (Demo)",
+        "district": "Bengaluru North (Demo)",
+        "locality": "Sector 4 Civic Reserve",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.588,
+              12.9722
+            ],
+            [
+              77.59039999999999,
+              12.9722
+            ],
+            [
+              77.59039999999999,
+              12.9738
+            ],
+            [
+              77.588,
+              12.9738
+            ],
+            [
+              77.588,
+              12.9722
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_code": "DEMO-GOV-002",
+        "name": "East Transit Corridor Parcel (Fictional)",
+        "ownership_category": "GOVERNMENT_LAND",
+        "state": "Karnataka (Demo)",
+        "district": "Bengaluru East (Demo)",
+        "locality": "Kaveri Bypass Zone",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5842,
+              12.9682
+            ],
+            [
+              77.5867,
+              12.9682
+            ],
+            [
+              77.5867,
+              12.969899999999999
+            ],
+            [
+              77.5842,
+              12.969899999999999
+            ],
+            [
+              77.5842,
+              12.9682
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_code": "DEMO-PUB-003",
+        "name": "Lakefront Civic Park (Fictional)",
+        "ownership_category": "PUBLIC_LAND",
+        "state": "Karnataka (Demo)",
+        "district": "Bengaluru South (Demo)",
+        "locality": "Willow Tank Promenade",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5882,
+              12.968
+            ],
+            [
+              77.5908,
+              12.968
+            ],
+            [
+              77.5908,
+              12.97
+            ],
+            [
+              77.5882,
+              12.97
+            ],
+            [
+              77.5882,
+              12.968
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_code": "DEMO-FOR-004",
+        "name": "Greenbelt Forest Compartment 7 (Fictional)",
+        "ownership_category": "FOREST_AREA",
+        "state": "Karnataka (Demo)",
+        "district": "Bengaluru North (Demo)",
+        "locality": "Northern Canopy Belt",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.592,
+              12.9702
+            ],
+            [
+              77.5941,
+              12.9702
+            ],
+            [
+              77.5941,
+              12.9722
+            ],
+            [
+              77.592,
+              12.9722
+            ],
+            [
+              77.592,
+              12.9702
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_code": "DEMO-PRT-005",
+        "name": "Heritage Waterworks Buffer (Fictional)",
+        "ownership_category": "PROTECTED_ZONE",
+        "state": "Karnataka (Demo)",
+        "district": "Bengaluru Central (Demo)",
+        "locality": "Old Aqueduct Precinct",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5806,
+              12.9698
+            ],
+            [
+              77.5827,
+              12.9698
+            ],
+            [
+              77.5827,
+              12.971599999999999
+            ],
+            [
+              77.5806,
+              12.971599999999999
+            ],
+            [
+              77.5806,
+              12.9698
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_code": "DEMO-PUB-006",
+        "name": "West Community Playfield (Fictional)",
+        "ownership_category": "PUBLIC_LAND",
+        "state": "Karnataka (Demo)",
+        "district": "Bengaluru West (Demo)",
+        "locality": "Subhash Extension",
+        "is_demo": true
+      }
+    }
+  ]
+}

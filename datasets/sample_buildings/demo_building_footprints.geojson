@@ -1,0 +1,917 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5844,
+              12.9725
+            ],
+            [
+              77.58468,
+              12.9725
+            ],
+            [
+              77.58468,
+              12.97272
+            ],
+            [
+              77.5844,
+              12.97272
+            ],
+            [
+              77.5844,
+              12.9725
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_code": "DEMO-BLD-001",
+        "label": "Warehouse Shed (Demo)",
+        "confidence": 0.94,
+        "change_status": "NEW",
+        "detected_date": "2026-10-18",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5859,
+              12.9723
+            ],
+            [
+              77.58635,
+              12.9723
+            ],
+            [
+              77.58635,
+              12.972520000000001
+            ],
+            [
+              77.5859,
+              12.972520000000001
+            ],
+            [
+              77.5859,
+              12.9723
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_code": "DEMO-BLD-002",
+        "label": "Partial Commercial Wing (Demo)",
+        "confidence": 0.89,
+        "change_status": "NEW",
+        "detected_date": "2026-08-12",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5849,
+              12.9733
+            ],
+            [
+              77.58510000000001,
+              12.9733
+            ],
+            [
+              77.58510000000001,
+              12.97348
+            ],
+            [
+              77.5849,
+              12.97348
+            ],
+            [
+              77.5849,
+              12.9733
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_code": "DEMO-BLD-003",
+        "label": "Expanded Outbuilding (Demo)",
+        "confidence": 0.82,
+        "change_status": "MODIFIED",
+        "detected_date": "2026-05-09",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5842,
+              12.9739
+            ],
+            [
+              77.58442,
+              12.9739
+            ],
+            [
+              77.58442,
+              12.97406
+            ],
+            [
+              77.5842,
+              12.97406
+            ],
+            [
+              77.5842,
+              12.9739
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_code": "DEMO-BLD-004",
+        "label": "Adjacent Residence (Outside)",
+        "confidence": 0.87,
+        "change_status": "EXISTING",
+        "detected_date": "2025-01-14",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5886,
+              12.9726
+            ],
+            [
+              77.58892,
+              12.9726
+            ],
+            [
+              77.58892,
+              12.97284
+            ],
+            [
+              77.5886,
+              12.97284
+            ],
+            [
+              77.5886,
+              12.9726
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_code": "DEMO-BLD-005",
+        "label": "New Concrete Structure (Demo)",
+        "confidence": 0.91,
+        "change_status": "NEW",
+        "detected_date": "2026-11-04",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5902,
+              12.9727
+            ],
+            [
+              77.59062,
+              12.9727
+            ],
+            [
+              77.59062,
+              12.9729
+            ],
+            [
+              77.5902,
+              12.9729
+            ],
+            [
+              77.5902,
+              12.9727
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_code": "DEMO-BLD-006",
+        "label": "East Boundary Extension (Demo)",
+        "confidence": 0.86,
+        "change_status": "NEW",
+        "detected_date": "2026-09-22",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5894,
+              12.9731
+            ],
+            [
+              77.58958,
+              12.9731
+            ],
+            [
+              77.58958,
+              12.97326
+            ],
+            [
+              77.5894,
+              12.97326
+            ],
+            [
+              77.5894,
+              12.9731
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_code": "DEMO-BLD-007",
+        "label": "Utility Cabin (Demo)",
+        "confidence": 0.78,
+        "change_status": "EXISTING",
+        "detected_date": "2025-01-15",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5907,
+              12.9732
+            ],
+            [
+              77.59092,
+              12.9732
+            ],
+            [
+              77.59092,
+              12.9734
+            ],
+            [
+              77.5907,
+              12.9734
+            ],
+            [
+              77.5907,
+              12.9732
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_code": "DEMO-BLD-008",
+        "label": "External Building (Clear)",
+        "confidence": 0.9,
+        "change_status": "EXISTING",
+        "detected_date": "2025-01-15",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5853,
+              12.9684
+            ],
+            [
+              77.58556,
+              12.9684
+            ],
+            [
+              77.58556,
+              12.9686
+            ],
+            [
+              77.5853,
+              12.9686
+            ],
+            [
+              77.5853,
+              12.9684
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_code": "DEMO-BLD-009",
+        "label": "Lakefront Structure (Demo)",
+        "confidence": 0.93,
+        "change_status": "NEW",
+        "detected_date": "2026-07-19",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5864,
+              12.9688
+            ],
+            [
+              77.58688,
+              12.9688
+            ],
+            [
+              77.58688,
+              12.96904
+            ],
+            [
+              77.5864,
+              12.96904
+            ],
+            [
+              77.5864,
+              12.9688
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_code": "DEMO-BLD-010",
+        "label": "Partially Encroaching Shed (Demo)",
+        "confidence": 0.88,
+        "change_status": "MODIFIED",
+        "detected_date": "2026-04-11",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5846,
+              12.9692
+            ],
+            [
+              77.58479,
+              12.9692
+            ],
+            [
+              77.58479,
+              12.96935
+            ],
+            [
+              77.5846,
+              12.96935
+            ],
+            [
+              77.5846,
+              12.9692
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_code": "DEMO-BLD-011",
+        "label": "Park Kiosk (Demo)",
+        "confidence": 0.76,
+        "change_status": "EXISTING",
+        "detected_date": "2025-01-15",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5837,
+              12.9686
+            ],
+            [
+              77.58394999999999,
+              12.9686
+            ],
+            [
+              77.58394999999999,
+              12.9688
+            ],
+            [
+              77.5837,
+              12.9688
+            ],
+            [
+              77.5837,
+              12.9686
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_code": "DEMO-BLD-012",
+        "label": "Nearby Private Home (Clear)",
+        "confidence": 0.92,
+        "change_status": "EXISTING",
+        "detected_date": "2025-01-15",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5888,
+              12.9685
+            ],
+            [
+              77.58918000000001,
+              12.9685
+            ],
+            [
+              77.58918000000001,
+              12.96878
+            ],
+            [
+              77.5888,
+              12.96878
+            ],
+            [
+              77.5888,
+              12.9685
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_code": "DEMO-BLD-013",
+        "label": "Unpermitted Block Structure (Demo)",
+        "confidence": 0.96,
+        "change_status": "NEW",
+        "detected_date": "2026-11-28",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5897,
+              12.9691
+            ],
+            [
+              77.58999999999999,
+              12.9691
+            ],
+            [
+              77.58999999999999,
+              12.96932
+            ],
+            [
+              77.5897,
+              12.96932
+            ],
+            [
+              77.5897,
+              12.9691
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_code": "DEMO-BLD-014",
+        "label": "Forest Clearing Structure (Demo)",
+        "confidence": 0.92,
+        "change_status": "NEW",
+        "detected_date": "2026-06-30",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5906,
+              12.9683
+            ],
+            [
+              77.591,
+              12.9683
+            ],
+            [
+              77.591,
+              12.968509999999998
+            ],
+            [
+              77.5906,
+              12.968509999999998
+            ],
+            [
+              77.5906,
+              12.9683
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_code": "DEMO-BLD-015",
+        "label": "Border Shed Expansion (Demo)",
+        "confidence": 0.84,
+        "change_status": "MODIFIED",
+        "detected_date": "2026-03-14",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.588,
+              12.9702
+            ],
+            [
+              77.58821999999999,
+              12.9702
+            ],
+            [
+              77.58821999999999,
+              12.97038
+            ],
+            [
+              77.588,
+              12.97038
+            ],
+            [
+              77.588,
+              12.9702
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_code": "DEMO-BLD-016",
+        "label": "Roadside Structure (Outside)",
+        "confidence": 0.85,
+        "change_status": "EXISTING",
+        "detected_date": "2025-01-15",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5925,
+              12.9708
+            ],
+            [
+              77.59279000000001,
+              12.9708
+            ],
+            [
+              77.59279000000001,
+              12.97105
+            ],
+            [
+              77.5925,
+              12.97105
+            ],
+            [
+              77.5925,
+              12.9708
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_code": "DEMO-BLD-017",
+        "label": "Heritage Buffer Construction (Demo)",
+        "confidence": 0.95,
+        "change_status": "NEW",
+        "detected_date": "2026-12-03",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5938,
+              12.9714
+            ],
+            [
+              77.59426,
+              12.9714
+            ],
+            [
+              77.59426,
+              12.971599999999999
+            ],
+            [
+              77.5938,
+              12.971599999999999
+            ],
+            [
+              77.5938,
+              12.9714
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_code": "DEMO-BLD-018",
+        "label": "East Wall Encroachment (Demo)",
+        "confidence": 0.81,
+        "change_status": "NEW",
+        "detected_date": "2026-09-05",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5923,
+              12.9724
+            ],
+            [
+              77.59254,
+              12.9724
+            ],
+            [
+              77.59254,
+              12.97259
+            ],
+            [
+              77.5923,
+              12.97259
+            ],
+            [
+              77.5923,
+              12.9724
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_code": "DEMO-BLD-019",
+        "label": "Outside Shop Row (Clear)",
+        "confidence": 0.88,
+        "change_status": "EXISTING",
+        "detected_date": "2025-01-15",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5811,
+              12.9703
+            ],
+            [
+              77.58132,
+              12.9703
+            ],
+            [
+              77.58132,
+              12.97048
+            ],
+            [
+              77.5811,
+              12.97048
+            ],
+            [
+              77.5811,
+              12.9703
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_code": "DEMO-BLD-020",
+        "label": "Temporary Shed (Demo)",
+        "confidence": 0.72,
+        "change_status": "NEW",
+        "detected_date": "2026-08-29",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5825,
+              12.9707
+            ],
+            [
+              77.58288,
+              12.9707
+            ],
+            [
+              77.58288,
+              12.970880000000001
+            ],
+            [
+              77.5825,
+              12.970880000000001
+            ],
+            [
+              77.5825,
+              12.9707
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_code": "DEMO-BLD-021",
+        "label": "Corner Extension (Demo)",
+        "confidence": 0.77,
+        "change_status": "MODIFIED",
+        "detected_date": "2026-02-18",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5868,
+              12.9712
+            ],
+            [
+              77.58706,
+              12.9712
+            ],
+            [
+              77.58706,
+              12.97142
+            ],
+            [
+              77.5868,
+              12.97142
+            ],
+            [
+              77.5868,
+              12.9712
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_code": "DEMO-BLD-022",
+        "label": "Private Apartment (Clear)",
+        "confidence": 0.91,
+        "change_status": "EXISTING",
+        "detected_date": "2025-01-15",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5872,
+              12.97
+            ],
+            [
+              77.58742,
+              12.97
+            ],
+            [
+              77.58742,
+              12.9702
+            ],
+            [
+              77.5872,
+              12.9702
+            ],
+            [
+              77.5872,
+              12.97
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_code": "DEMO-BLD-023",
+        "label": "Private Office (Clear)",
+        "confidence": 0.88,
+        "change_status": "EXISTING",
+        "detected_date": "2025-01-15",
+        "is_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5846,
+              12.9722
+            ],
+            [
+              77.58478,
+              12.9722
+            ],
+            [
+              77.58478,
+              12.97235
+            ],
+            [
+              77.5846,
+              12.97235
+            ],
+            [
+              77.5846,
+              12.9722
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_code": "DEMO-BLD-024",
+        "label": "Demolished Old Shed (Demo)",
+        "confidence": 0.79,
+        "change_status": "REMOVED",
+        "detected_date": "2025-01-15",
+        "is_demo": true
+      }
+    }
+  ]
+}
